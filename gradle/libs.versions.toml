@@ -10,7 +10,7 @@ lifecycle = "2.11.1"
 junit = "4.13.2"
 jellyfinSdk = "1.9.4"
 media3 = "1.11.1"
-coil = "3.6.3"
+coil = "3.7.0"
 slf4j = "2.0.20"
 palette = "1.1.0"
 
